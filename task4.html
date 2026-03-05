@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FitLife App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Task4.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<div class="phone">
+
+    <!-- Screen 1: Welcome -->
+    <section class="screen active" id="screen1">
+        <h1>FitLife</h1>
+        <p>Your fitness journey starts here</p>
+        <button onclick="nextScreen(2)">Get Started</button>
+    </section>
+
+    <!-- Screen 2: Onboarding -->
+    <section class="screen" id="screen2">
+        <h2>Track Your Fitness</h2>
+        <p>Monitor workouts, calories & progress</p>
+        <button onclick="nextScreen(3)">Next</button>
+    </section>
+
+    <!-- Screen 3: Profile Setup -->
+    <section class="screen" id="screen3">
+        <h2>Set Up Profile</h2>
+        <input type="text" placeholder="Name">
+        <input type="number" placeholder="Age">
+        <input type="number" placeholder="Weight (kg)">
+        <button onclick="nextScreen(4)">Continue</button>
+    </section>
+
+    <!-- Screen 4: Goal Selection -->
+    <section class="screen" id="screen4">
+        <h2>Select Your Goal</h2>
+
+        <div class="goal">Lose Weight</div>
+        <div class="goal">Build Muscle</div>
+        <div class="goal">Stay Fit</div>
+
+        <button onclick="nextScreen(5)">Finish</button>
+    </section>
+
+    <!-- Screen 5: Success -->
+    <section class="screen" id="screen5">
+        <h2>🎉 All Set!</h2>
+        <p>Your personalized fitness plan is ready.</p>
+        <button onclick="restart()">Go to Dashboard</button>
+    </section>
+
+</div>
+
+</body>
+</html>
